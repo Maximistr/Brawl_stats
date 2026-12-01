@@ -8,37 +8,26 @@
   "trophies": 114336,
   "highestTrophies": 114336,
   "totalPrestigeLevel": 91,
-  "fame": 96708,
+  "fame": 96713,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 234,
-  "expPoints": 279925,
+  "expPoints": 279951,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 13841,
+  "3vs3Victories": 13843,
   "soloVictories": 1848,
   "duoVictories": 1337,
   "bestRoboRumbleTime": 12,
   "bestTimeAsBigBrawler": 0,
   "rankedSeasonId": 51,
-  "rankedRank": 11,
-  "rankedRankName": "DIAMOND II",
-  "rankedElo": 3811,
-  "highestSeasonRankedRank": 11,
-  "highestSeasonRankedRankName": "DIAMOND II",
-  "highestSeasonRankedElo": 3886,
+  "rankedRank": 12,
+  "rankedRankName": "DIAMOND III",
+  "rankedElo": 4016,
+  "highestSeasonRankedRank": 12,
+  "highestSeasonRankedRankName": "DIAMOND III",
+  "highestSeasonRankedElo": 4016,
   "highestAllTimeRankedRank": 14,
   "highestAllTimeRankedRankName": "MYTHIC II",
   "highestAllTimeRankedElo": 5307,
-  "bestBossFightSpeedrunTimes": [
-    {
-      "event": {
-        "id": 0,
-        "modeId": 0
-      },
-      "bestTimeInSeconds": 167,
-      "difficulty": 10,
-      "difficultyName": "Impossible VI"
-    }
-  ],
   "club": {
     "tag": "#2PGGYUP22",
     "name": "Druhá Šance"
