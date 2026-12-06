@@ -5,15 +5,15 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 114420,
-  "highestTrophies": 114420,
-  "totalPrestigeLevel": 91,
+  "trophies": 114693,
+  "highestTrophies": 114693,
+  "totalPrestigeLevel": 92,
   "fame": 96713,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 234,
-  "expPoints": 280103,
+  "expPoints": 280373,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 13852,
+  "3vs3Victories": 13868,
   "soloVictories": 1848,
   "duoVictories": 1337,
   "bestRoboRumbleTime": 12,
@@ -1039,8 +1039,8 @@
       "name": "GENE",
       "power": 9,
       "rank": 3,
-      "trophies": 529,
-      "highestTrophies": 533,
+      "trophies": 548,
+      "highestTrophies": 552,
       "prestigeLevel": 0,
       "currentWinStreak": 0,
       "maxWinStreak": 5,
@@ -2027,10 +2027,10 @@
       "name": "BYRON",
       "power": 11,
       "rank": 5,
-      "trophies": 1141,
-      "highestTrophies": 1141,
+      "trophies": 1149,
+      "highestTrophies": 1149,
       "prestigeLevel": 1,
-      "currentWinStreak": 3,
+      "currentWinStreak": 1,
       "maxWinStreak": 27,
       "skin": {
         "id": 29001279,
@@ -2123,7 +2123,7 @@
         }
       ],
       "buffies": {
-        "gadget": false,
+        "gadget": true,
         "starPower": true,
         "hyperCharge": true
       }
@@ -2724,11 +2724,11 @@
       "id": 16000058,
       "name": "BONNIE",
       "power": 11,
-      "rank": 4,
-      "trophies": 774,
-      "highestTrophies": 774,
-      "prestigeLevel": 0,
-      "currentWinStreak": 3,
+      "rank": 5,
+      "trophies": 1015,
+      "highestTrophies": 1015,
+      "prestigeLevel": 1,
+      "currentWinStreak": 2,
       "maxWinStreak": 8,
       "skin": {
         "id": 29000892,
@@ -3874,8 +3874,8 @@
       "name": "BERRY",
       "power": 11,
       "rank": 5,
-      "trophies": 1008,
-      "highestTrophies": 1013,
+      "trophies": 1013,
+      "highestTrophies": 1018,
       "prestigeLevel": 1,
       "currentWinStreak": 0,
       "maxWinStreak": 9,
@@ -4177,7 +4177,7 @@
     {
       "id": 16000089,
       "name": "MEEPLE",
-      "power": 10,
+      "power": 11,
       "rank": 5,
       "trophies": 1005,
       "highestTrophies": 1005,
@@ -4936,8 +4936,8 @@
       "currentWinStreak": 0,
       "maxWinStreak": 17,
       "skin": {
-        "id": 29001599,
-        "name": "STARR NOVA"
+        "id": 29001898,
+        "name": "GINGERBREAD STARR NOVA"
       },
       "gadgets": [
         {
