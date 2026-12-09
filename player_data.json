@@ -5,15 +5,15 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 114773,
-  "highestTrophies": 114773,
+  "trophies": 114850,
+  "highestTrophies": 114850,
   "totalPrestigeLevel": 92,
-  "fame": 96713,
+  "fame": 96733,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 234,
-  "expPoints": 280495,
+  "expPoints": 280647,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 13876,
+  "3vs3Victories": 13887,
   "soloVictories": 1848,
   "duoVictories": 1337,
   "bestRoboRumbleTime": 12,
@@ -2217,11 +2217,11 @@
       "id": 16000046,
       "name": "BELLE",
       "power": 7,
-      "rank": 3,
-      "trophies": 730,
-      "highestTrophies": 730,
+      "rank": 4,
+      "trophies": 760,
+      "highestTrophies": 760,
       "prestigeLevel": 0,
-      "currentWinStreak": 7,
+      "currentWinStreak": 3,
       "maxWinStreak": 7,
       "skin": {
         "id": 29000972,
@@ -4930,10 +4930,10 @@
       "name": "STARR NOVA",
       "power": 11,
       "rank": 5,
-      "trophies": 1065,
-      "highestTrophies": 1067,
+      "trophies": 1102,
+      "highestTrophies": 1108,
       "prestigeLevel": 1,
-      "currentWinStreak": 1,
+      "currentWinStreak": 0,
       "maxWinStreak": 17,
       "skin": {
         "id": 29001898,
@@ -5201,6 +5201,40 @@
           "name": "BUG SWARM"
         }
       ],
+      "buffies": {
+        "gadget": false,
+        "starPower": false,
+        "hyperCharge": false
+      }
+    },
+    {
+      "id": 16000111,
+      "name": "THUNDER FROGS",
+      "power": 9,
+      "rank": 1,
+      "trophies": 10,
+      "highestTrophies": 10,
+      "prestigeLevel": 0,
+      "currentWinStreak": 1,
+      "maxWinStreak": 1,
+      "skin": {
+        "id": 29001883,
+        "name": "THUNDER FROGS"
+      },
+      "gadgets": [
+        {
+          "id": 23001498,
+          "name": "DOUBLE JUMPERS"
+        }
+      ],
+      "gears": [],
+      "starPowers": [
+        {
+          "id": 23001496,
+          "name": "LEECH LANDING"
+        }
+      ],
+      "hyperCharges": [],
       "buffies": {
         "gadget": false,
         "starPower": false,
