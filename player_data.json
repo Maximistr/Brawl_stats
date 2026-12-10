@@ -5,16 +5,16 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 114850,
-  "highestTrophies": 114850,
+  "trophies": 115073,
+  "highestTrophies": 115073,
   "totalPrestigeLevel": 92,
   "fame": 96733,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 234,
-  "expPoints": 280647,
+  "expPoints": 280814,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 13887,
-  "soloVictories": 1848,
+  "3vs3Victories": 13899,
+  "soloVictories": 1851,
   "duoVictories": 1337,
   "bestRoboRumbleTime": 12,
   "bestTimeAsBigBrawler": 0,
@@ -2080,10 +2080,10 @@
       "name": "EDGAR",
       "power": 11,
       "rank": 5,
-      "trophies": 1532,
-      "highestTrophies": 1539,
+      "trophies": 1542,
+      "highestTrophies": 1542,
       "prestigeLevel": 1,
-      "currentWinStreak": 0,
+      "currentWinStreak": 1,
       "maxWinStreak": 12,
       "skin": {
         "id": 29000997,
@@ -5212,11 +5212,11 @@
       "name": "THUNDER FROGS",
       "power": 9,
       "rank": 1,
-      "trophies": 10,
-      "highestTrophies": 10,
+      "trophies": 223,
+      "highestTrophies": 223,
       "prestigeLevel": 0,
       "currentWinStreak": 1,
-      "maxWinStreak": 1,
+      "maxWinStreak": 13,
       "skin": {
         "id": 29001883,
         "name": "THUNDER FROGS"
@@ -5232,6 +5232,10 @@
         {
           "id": 23001496,
           "name": "LEECH LANDING"
+        },
+        {
+          "id": 23001497,
+          "name": "SWAMP STOMPS"
         }
       ],
       "hyperCharges": [],
