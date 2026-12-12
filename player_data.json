@@ -5,15 +5,15 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 115140,
-  "highestTrophies": 115140,
+  "trophies": 115401,
+  "highestTrophies": 115401,
   "totalPrestigeLevel": 92,
-  "fame": 98643,
+  "fame": 98853,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 234,
-  "expPoints": 281062,
+  "expPoints": 281322,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 13916,
+  "3vs3Victories": 13934,
   "soloVictories": 1851,
   "duoVictories": 1337,
   "bestRoboRumbleTime": 12,
@@ -5212,10 +5212,10 @@
       "name": "THUNDER FROGS",
       "power": 9,
       "rank": 2,
-      "trophies": 280,
-      "highestTrophies": 280,
+      "trophies": 307,
+      "highestTrophies": 307,
       "prestigeLevel": 0,
-      "currentWinStreak": 3,
+      "currentWinStreak": 5,
       "maxWinStreak": 13,
       "skin": {
         "id": 29001883,
@@ -5236,6 +5236,54 @@
         {
           "id": 23001497,
           "name": "SWAMP STOMPS"
+        }
+      ],
+      "hyperCharges": [],
+      "buffies": {
+        "gadget": false,
+        "starPower": false,
+        "hyperCharge": false
+      }
+    },
+    {
+      "id": 16000112,
+      "name": "REY",
+      "power": 9,
+      "rank": 1,
+      "trophies": 234,
+      "highestTrophies": 234,
+      "prestigeLevel": 0,
+      "currentWinStreak": 1,
+      "maxWinStreak": 14,
+      "skin": {
+        "id": 29001884,
+        "name": "REY"
+      },
+      "gadgets": [
+        {
+          "id": 23001507,
+          "name": "QUEEN'S GAMBIT"
+        },
+        {
+          "id": 23001508,
+          "name": "REY LOPEZ"
+        }
+      ],
+      "gears": [
+        {
+          "id": 62000002,
+          "name": "DAMAGE",
+          "level": 3
+        }
+      ],
+      "starPowers": [
+        {
+          "id": 23001505,
+          "name": "CLOCK MANAGEMENT"
+        },
+        {
+          "id": 23001506,
+          "name": "EN PASSANT"
         }
       ],
       "hyperCharges": [],
