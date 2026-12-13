@@ -11,9 +11,9 @@
   "fame": 98853,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 234,
-  "expPoints": 281322,
+  "expPoints": 281388,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 13934,
+  "3vs3Victories": 13937,
   "soloVictories": 1851,
   "duoVictories": 1337,
   "bestRoboRumbleTime": 12,
@@ -945,8 +945,8 @@
       "currentWinStreak": 0,
       "maxWinStreak": 9,
       "skin": {
-        "id": 29000165,
-        "name": "DARK BUNNY PENNY"
+        "id": 29000088,
+        "name": "BUNNY PENNY"
       },
       "gadgets": [
         {
