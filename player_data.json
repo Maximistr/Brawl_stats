@@ -5,23 +5,23 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 115401,
-  "highestTrophies": 115401,
+  "trophies": 115442,
+  "highestTrophies": 115444,
   "totalPrestigeLevel": 92,
-  "fame": 98853,
+  "fame": 98913,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 234,
-  "expPoints": 281388,
+  "expPoints": 281576,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 13937,
+  "3vs3Victories": 13947,
   "soloVictories": 1851,
   "duoVictories": 1337,
   "bestRoboRumbleTime": 12,
   "bestTimeAsBigBrawler": 0,
   "rankedSeasonId": 51,
-  "rankedRank": 11,
-  "rankedRankName": "DIAMOND II",
-  "rankedElo": 3990,
+  "rankedRank": 12,
+  "rankedRankName": "DIAMOND III",
+  "rankedElo": 4014,
   "highestSeasonRankedRank": 12,
   "highestSeasonRankedRankName": "DIAMOND III",
   "highestSeasonRankedElo": 4114,
@@ -423,8 +423,8 @@
       "currentWinStreak": 0,
       "maxWinStreak": 8,
       "skin": {
-        "id": 29000015,
-        "name": "PANDA NITA"
+        "id": 29000606,
+        "name": "GUMMYBEAR NITA"
       },
       "gadgets": [
         {
@@ -5212,10 +5212,10 @@
       "name": "THUNDER FROGS",
       "power": 9,
       "rank": 2,
-      "trophies": 307,
-      "highestTrophies": 307,
+      "trophies": 320,
+      "highestTrophies": 322,
       "prestigeLevel": 0,
-      "currentWinStreak": 5,
+      "currentWinStreak": 0,
       "maxWinStreak": 13,
       "skin": {
         "id": 29001883,
@@ -5248,12 +5248,12 @@
     {
       "id": 16000112,
       "name": "REY",
-      "power": 9,
-      "rank": 1,
-      "trophies": 234,
-      "highestTrophies": 234,
+      "power": 10,
+      "rank": 2,
+      "trophies": 262,
+      "highestTrophies": 263,
       "prestigeLevel": 0,
-      "currentWinStreak": 1,
+      "currentWinStreak": 0,
       "maxWinStreak": 14,
       "skin": {
         "id": 29001884,
@@ -5273,6 +5273,11 @@
         {
           "id": 62000002,
           "name": "DAMAGE",
+          "level": 3
+        },
+        {
+          "id": 62000001,
+          "name": "HEALTH",
           "level": 3
         }
       ],
