@@ -5,15 +5,15 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 115442,
-  "highestTrophies": 115444,
+  "trophies": 115515,
+  "highestTrophies": 115515,
   "totalPrestigeLevel": 92,
-  "fame": 98913,
+  "fame": 99013,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 234,
-  "expPoints": 281576,
+  "expPoints": 281670,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 13947,
+  "3vs3Victories": 13954,
   "soloVictories": 1851,
   "duoVictories": 1337,
   "bestRoboRumbleTime": 12,
@@ -5212,10 +5212,10 @@
       "name": "THUNDER FROGS",
       "power": 9,
       "rank": 2,
-      "trophies": 320,
-      "highestTrophies": 322,
+      "trophies": 393,
+      "highestTrophies": 393,
       "prestigeLevel": 0,
-      "currentWinStreak": 0,
+      "currentWinStreak": 1,
       "maxWinStreak": 13,
       "skin": {
         "id": 29001883,
@@ -5225,6 +5225,10 @@
         {
           "id": 23001498,
           "name": "DOUBLE JUMPERS"
+        },
+        {
+          "id": 23001499,
+          "name": "SOOTHING SHOCK"
         }
       ],
       "gears": [],
