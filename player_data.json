@@ -5,15 +5,15 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 115515,
-  "highestTrophies": 115515,
+  "trophies": 115522,
+  "highestTrophies": 115526,
   "totalPrestigeLevel": 92,
   "fame": 99013,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 234,
-  "expPoints": 281670,
+  "expPoints": 281692,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 13954,
+  "3vs3Victories": 13955,
   "soloVictories": 1851,
   "duoVictories": 1337,
   "bestRoboRumbleTime": 12,
@@ -5212,10 +5212,10 @@
       "name": "THUNDER FROGS",
       "power": 9,
       "rank": 2,
-      "trophies": 393,
-      "highestTrophies": 393,
+      "trophies": 400,
+      "highestTrophies": 404,
       "prestigeLevel": 0,
-      "currentWinStreak": 1,
+      "currentWinStreak": 0,
       "maxWinStreak": 13,
       "skin": {
         "id": 29001883,
@@ -5242,7 +5242,12 @@
           "name": "SWAMP STOMPS"
         }
       ],
-      "hyperCharges": [],
+      "hyperCharges": [
+        {
+          "id": 23001500,
+          "name": "TRIPLE THE TRICKS"
+        }
+      ],
       "buffies": {
         "gadget": false,
         "starPower": false,
