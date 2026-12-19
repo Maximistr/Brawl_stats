@@ -5,17 +5,17 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 115522,
-  "highestTrophies": 115526,
+  "trophies": 115616,
+  "highestTrophies": 115616,
   "totalPrestigeLevel": 92,
-  "fame": 99518,
+  "fame": 99623,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 234,
-  "expPoints": 281692,
+  "expPoints": 281816,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 13955,
+  "3vs3Victories": 13958,
   "soloVictories": 1851,
-  "duoVictories": 1337,
+  "duoVictories": 1342,
   "bestRoboRumbleTime": 12,
   "bestTimeAsBigBrawler": 0,
   "rankedSeasonId": 52,
@@ -222,7 +222,7 @@
         }
       ],
       "buffies": {
-        "gadget": false,
+        "gadget": true,
         "starPower": true,
         "hyperCharge": true
       }
@@ -1583,7 +1583,7 @@
       ],
       "buffies": {
         "gadget": false,
-        "starPower": false,
+        "starPower": true,
         "hyperCharge": false
       }
     },
@@ -5212,10 +5212,10 @@
       "name": "THUNDER FROGS",
       "power": 9,
       "rank": 2,
-      "trophies": 400,
-      "highestTrophies": 404,
+      "trophies": 429,
+      "highestTrophies": 429,
       "prestigeLevel": 0,
-      "currentWinStreak": 0,
+      "currentWinStreak": 2,
       "maxWinStreak": 13,
       "skin": {
         "id": 29001883,
@@ -5259,10 +5259,10 @@
       "name": "REY",
       "power": 10,
       "rank": 2,
-      "trophies": 262,
-      "highestTrophies": 263,
+      "trophies": 327,
+      "highestTrophies": 327,
       "prestigeLevel": 0,
-      "currentWinStreak": 0,
+      "currentWinStreak": 2,
       "maxWinStreak": 14,
       "skin": {
         "id": 29001884,
