@@ -5,15 +5,15 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 115868,
-  "highestTrophies": 115868,
+  "trophies": 115894,
+  "highestTrophies": 115897,
   "totalPrestigeLevel": 92,
-  "fame": 100896,
+  "fame": 101026,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 235,
-  "expPoints": 282538,
+  "expPoints": 282664,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 14006,
+  "3vs3Victories": 14016,
   "soloVictories": 1851,
   "duoVictories": 1342,
   "bestRoboRumbleTime": 12,
@@ -807,8 +807,8 @@
       "currentWinStreak": 0,
       "maxWinStreak": 4,
       "skin": {
-        "id": 29000556,
-        "name": "STONKS PAM"
+        "id": 29001113,
+        "name": "EGG PAM"
       },
       "gadgets": [
         {
@@ -5212,10 +5212,10 @@
       "name": "THUNDER FROGS",
       "power": 11,
       "rank": 3,
-      "trophies": 636,
-      "highestTrophies": 636,
+      "trophies": 662,
+      "highestTrophies": 665,
       "prestigeLevel": 0,
-      "currentWinStreak": 1,
+      "currentWinStreak": 0,
       "maxWinStreak": 13,
       "skin": {
         "id": 29001883,
