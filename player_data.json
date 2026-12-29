@@ -5,15 +5,15 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 115942,
-  "highestTrophies": 115948,
+  "trophies": 116002,
+  "highestTrophies": 116002,
   "totalPrestigeLevel": 92,
-  "fame": 101036,
+  "fame": 101370,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 235,
-  "expPoints": 282796,
+  "expPoints": 283010,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 14024,
+  "3vs3Victories": 14036,
   "soloVictories": 1851,
   "duoVictories": 1342,
   "bestRoboRumbleTime": 12,
@@ -799,7 +799,7 @@
     {
       "id": 16000016,
       "name": "PAM",
-      "power": 8,
+      "power": 9,
       "rank": 3,
       "trophies": 664,
       "highestTrophies": 667,
@@ -1353,7 +1353,7 @@
     {
       "id": 16000027,
       "name": "8-BIT",
-      "power": 8,
+      "power": 11,
       "rank": 3,
       "trophies": 580,
       "highestTrophies": 582,
@@ -2216,7 +2216,7 @@
     {
       "id": 16000046,
       "name": "BELLE",
-      "power": 7,
+      "power": 9,
       "rank": 4,
       "trophies": 760,
       "highestTrophies": 760,
@@ -2453,7 +2453,7 @@
     {
       "id": 16000051,
       "name": "ASH",
-      "power": 7,
+      "power": 9,
       "rank": 2,
       "trophies": 418,
       "highestTrophies": 418,
@@ -2538,7 +2538,7 @@
     {
       "id": 16000053,
       "name": "LOLA",
-      "power": 7,
+      "power": 9,
       "rank": 2,
       "trophies": 320,
       "highestTrophies": 320,
@@ -2823,7 +2823,7 @@
     {
       "id": 16000060,
       "name": "SAM",
-      "power": 7,
+      "power": 9,
       "rank": 3,
       "trophies": 566,
       "highestTrophies": 567,
@@ -3051,10 +3051,10 @@
       "name": "MANDY",
       "power": 11,
       "rank": 5,
-      "trophies": 1281,
-      "highestTrophies": 1300,
+      "trophies": 1341,
+      "highestTrophies": 1341,
       "prestigeLevel": 1,
-      "currentWinStreak": 0,
+      "currentWinStreak": 5,
       "maxWinStreak": 10,
       "skin": {
         "id": 29001172,
@@ -3089,7 +3089,7 @@
       ],
       "buffies": {
         "gadget": true,
-        "starPower": false,
+        "starPower": true,
         "hyperCharge": true
       }
     },
@@ -3386,7 +3386,7 @@
     {
       "id": 16000072,
       "name": "PEARL",
-      "power": 7,
+      "power": 9,
       "rank": 3,
       "trophies": 515,
       "highestTrophies": 515,
@@ -3464,7 +3464,7 @@
       ],
       "buffies": {
         "gadget": true,
-        "starPower": false,
+        "starPower": true,
         "hyperCharge": true
       }
     },
