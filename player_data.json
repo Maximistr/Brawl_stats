@@ -5,15 +5,15 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 116002,
-  "highestTrophies": 116002,
+  "trophies": 116091,
+  "highestTrophies": 116094,
   "totalPrestigeLevel": 92,
-  "fame": 101370,
+  "fame": 101405,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 235,
-  "expPoints": 283010,
+  "expPoints": 283127,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 14036,
+  "3vs3Victories": 14043,
   "soloVictories": 1851,
   "duoVictories": 1342,
   "bestRoboRumbleTime": 12,
@@ -1355,14 +1355,14 @@
       "name": "8-BIT",
       "power": 11,
       "rank": 3,
-      "trophies": 580,
-      "highestTrophies": 582,
+      "trophies": 669,
+      "highestTrophies": 672,
       "prestigeLevel": 0,
       "currentWinStreak": 0,
       "maxWinStreak": 8,
       "skin": {
-        "id": 29000849,
-        "name": "PIANO 8-BIT"
+        "id": 29001226,
+        "name": "ASCENDED 8-BIT"
       },
       "gadgets": [
         {
@@ -1375,7 +1375,16 @@
         }
       ],
       "gears": [],
-      "starPowers": [],
+      "starPowers": [
+        {
+          "id": 23000168,
+          "name": "BOOSTED BOOSTER"
+        },
+        {
+          "id": 23000181,
+          "name": "PLUGGED IN"
+        }
+      ],
       "hyperCharges": [
         {
           "id": 23000854,
