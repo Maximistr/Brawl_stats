@@ -5,15 +5,15 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 116091,
-  "highestTrophies": 116094,
+  "trophies": 116150,
+  "highestTrophies": 116150,
   "totalPrestigeLevel": 92,
   "fame": 101405,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 235,
-  "expPoints": 283127,
+  "expPoints": 283188,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 14043,
+  "3vs3Victories": 14048,
   "soloVictories": 1851,
   "duoVictories": 1342,
   "bestRoboRumbleTime": 12,
@@ -1355,10 +1355,10 @@
       "name": "8-BIT",
       "power": 11,
       "rank": 3,
-      "trophies": 669,
-      "highestTrophies": 672,
+      "trophies": 727,
+      "highestTrophies": 727,
       "prestigeLevel": 0,
-      "currentWinStreak": 0,
+      "currentWinStreak": 5,
       "maxWinStreak": 8,
       "skin": {
         "id": 29001226,
@@ -3922,7 +3922,7 @@
       "buffies": {
         "gadget": false,
         "starPower": false,
-        "hyperCharge": false
+        "hyperCharge": true
       }
     },
     {
@@ -4510,7 +4510,7 @@
       "name": "TRUNK",
       "power": 9,
       "rank": 3,
-      "trophies": 682,
+      "trophies": 683,
       "highestTrophies": 688,
       "prestigeLevel": 0,
       "currentWinStreak": 0,
