@@ -5,17 +5,17 @@
   "icon": {
     "id": 28000566
   },
-  "trophies": 116150,
-  "highestTrophies": 116150,
+  "trophies": 116352,
+  "highestTrophies": 116358,
   "totalPrestigeLevel": 92,
-  "fame": 101405,
+  "fame": 101825,
   "fameTierName": "METEORIC FAME I",
   "expLevel": 235,
-  "expPoints": 283188,
+  "expPoints": 283541,
   "isQualifiedFromChampionshipChallenge": false,
-  "3vs3Victories": 14049,
-  "soloVictories": 1851,
-  "duoVictories": 1342,
+  "3vs3Victories": 14067,
+  "soloVictories": 1852,
+  "duoVictories": 1348,
   "bestRoboRumbleTime": 12,
   "bestTimeAsBigBrawler": 0,
   "rankedSeasonId": 52,
@@ -28,6 +28,17 @@
   "highestAllTimeRankedRank": 14,
   "highestAllTimeRankedRankName": "MYTHIC II",
   "highestAllTimeRankedElo": 5307,
+  "bestBossFightSpeedrunTimes": [
+    {
+      "event": {
+        "id": 0,
+        "modeId": 0
+      },
+      "bestTimeInSeconds": 123,
+      "difficulty": 5,
+      "difficultyName": "Impossible"
+    }
+  ],
   "club": {
     "tag": "#2PGGYUP22",
     "name": "Druhá Šance"
@@ -1354,11 +1365,11 @@
       "id": 16000027,
       "name": "8-BIT",
       "power": 11,
-      "rank": 3,
-      "trophies": 727,
-      "highestTrophies": 727,
+      "rank": 4,
+      "trophies": 929,
+      "highestTrophies": 935,
       "prestigeLevel": 0,
-      "currentWinStreak": 5,
+      "currentWinStreak": 0,
       "maxWinStreak": 8,
       "skin": {
         "id": 29001226,
@@ -5266,7 +5277,7 @@
     {
       "id": 16000112,
       "name": "REY",
-      "power": 10,
+      "power": 11,
       "rank": 2,
       "trophies": 327,
       "highestTrophies": 327,
@@ -5309,7 +5320,12 @@
           "name": "EN PASSANT"
         }
       ],
-      "hyperCharges": [],
+      "hyperCharges": [
+        {
+          "id": 23001526,
+          "name": "WINNING POSITION"
+        }
+      ],
       "buffies": {
         "gadget": false,
         "starPower": false,
